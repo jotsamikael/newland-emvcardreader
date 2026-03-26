@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ReadEMV</string>
+    <string name="keyboard_confirm">CONFIRM</string>
+    <string name="keyboard_cancel">CANCEL</string>
+    <string name="keyboard_backspace">BACKSPACE</string>
+</resources>
